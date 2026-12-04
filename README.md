@@ -349,3 +349,8 @@ plt.show()
 # Result:
 
  Thus, all the data visualization techniques of matplotlib has been implemented.
+
+
+ # Summary
+
+Data visualization is used to represent data graphically through charts, graphs, and maps to identify patterns, trends, and outliers. In this experiment, the required libraries are imported, the dataset is loaded, and different visualization techniques and tools are applied with suitable parameters to understand and analyze the data effectively.
